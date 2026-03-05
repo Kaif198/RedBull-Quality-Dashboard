@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality Performance Intelligence | Red Bull Global Operations</title>
+    <meta name="description" content="Red Bull Quality Performance Intelligence Platform — Global Quality Operations Strategic Overview. Monitor production quality, supplier performance, and predictive analytics across 6 global facilities.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Plotly.js -->
+    <script src="https://cdn.plot.ly/plotly-2.35.0.min.js"></script>
+
+    <!-- React 18 -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+    <!-- Babel Standalone for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Application CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="root"></div>
+
+    <!-- Data Layer (no JSX — plain JS) -->
+    <script src="js/data.js"></script>
+
+    <!-- ML/Statistical Models (no JSX — plain JS) -->
+    <script src="js/models.js"></script>
+
+    <!-- Narrative Engine (no JSX — plain JS) -->
+    <script src="js/narrative.js"></script>
+
+    <!-- React Components (JSX — needs Babel) -->
+    <script type="text/babel" src="js/components.js"></script>
+
+    <!-- Main Application (JSX — needs Babel) -->
+    <script type="text/babel" src="js/app.js"></script>
+</body>
+</html>
